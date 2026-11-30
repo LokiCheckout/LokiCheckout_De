@@ -1,6 +1,7 @@
-"Street Name","Street Name"
-Housenumber,Housenumber
-Addition,Addition
-"Postal code","Postal code"
-State,State
-Postcode,Postcode
+"Street Name","Straße"
+"Housenumber","Hausnummer"
+"Addition","Zusatz"
+"Postal code","Postleitzahl"
+"State","Bundesland"
+"State/Province","Bundesland"
+"Postcode","Postleitzahl"
