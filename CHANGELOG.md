@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3] - 10 December 2026
+### Fixed
+- German (de_DE) checkout now shows actual German labels for street, house number, addition, postcode and state/province fields, instead of untranslated English text
+
 ## [1.0.2] - 27 November 2026
 ### Fixed
 - Postcode field of German shipping addresses is now labelled "Postcode" (instead of "Postal code"), consistent with the billing address and other countries
